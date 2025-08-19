@@ -1,6 +1,5 @@
 'use client';
 import Carousel from "@/components/Carousel";
-import Navbar from "@/components/Navbar";
 import { motion } from "motion/react"
 import Link from "next/link";
 
