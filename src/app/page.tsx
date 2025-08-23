@@ -37,6 +37,13 @@ export default function Home() {
         </div>
       </motion.div >
 
+      <motion.div
+        initial={{ scale: 0.5, opacity: 0 }}
+        whileInView={{ scale: 1, opacity: 1 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.8, delay: 0.2 }}
+        className=" w-28 mx-auto border border-gray-400 my-16"></motion.div>
+
       {/* Carousel section */}
       <section className="">
         <Carousel></Carousel>

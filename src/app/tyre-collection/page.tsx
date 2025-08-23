@@ -2,8 +2,8 @@ import React from 'react';
 
 const page = () => {
     return (
-        <div className=' mt-16 pt-5'>
-            <div className="card bg-base-100 w-96 shadow-sm">
+        <div className=' mt-16 pt-5 text-white'>
+            <div className="card bg-white/10 w-96 shadow-sm">
                 <figure>
                     <img
                         src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
